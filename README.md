@@ -33,7 +33,7 @@ Both interactive programs stop when the user types `quit`; the command itself
 is not added to conversation history. Staff handoffs are directions to contact
 a person, not a claim that the mock submitted a ticket or changed an account.
 
-## Exercises and Class Notes
+## Exercises
 
 - [Exercise 1](exercise1.md) labels the original class parts and notes the later
   stock-tool addition.
@@ -41,4 +41,8 @@ a person, not a claim that the mock submitted a ticket or changed an account.
 - Exercise 3 adds `StockLookup`, `stock_reply()`, and stock tests.
 - Exercise 4 is [two_bots.py](two_bots.py), with an exact-output test.
 
-The [annotated class notes](week10_class_notes.md) document the classes and explain what each line does.
+## Class Documentation
+
+Every nonblank class source line has a comment explaining its operation and
+purpose. The [annotated class output](week10_class_notes.md) is archived separately to
+document the generated class code required by the lab.
