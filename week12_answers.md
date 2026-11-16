@@ -1,5 +1,7 @@
 # Week 12 Answers
 
+The results below came from runs with the local model.
+
 ## Exercise 1
 
 1. The customer typed: “I want to change my shipping address”, “It's order A102”,
