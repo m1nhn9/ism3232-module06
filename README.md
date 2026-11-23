@@ -1,5 +1,10 @@
 # Module 6: Building Agents
 
+This standalone repository contains Weeks 10–12. Run commands from this folder;
+the Python files and tests are at the repository root, as in the lab.
+The relevant commits were extracted from the combined coursework repository.
+Original messages and authors are preserved; extraction changed the commit IDs.
+
 ## Mini-Project: Campus Print Desk
 
 Campus Print Desk is a fictional campus print shop, and Piper answers FAQs about

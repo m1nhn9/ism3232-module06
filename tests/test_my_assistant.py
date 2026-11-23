@@ -1,8 +1,8 @@
-from module06_agents.fake_model import FakeModel
-from module06_agents.my_assistant import PrintShopAssistant
-from module06_agents.my_tool import FAQBook
-from module06_agents.print_queue import PrintQueue
-from module06_agents.print_toolbox import PrintToolbox
+from fake_model import FakeModel
+from my_assistant import PrintShopAssistant
+from my_tool import FAQBook
+from print_queue import PrintQueue
+from print_toolbox import PrintToolbox
 
 
 def make_bot(decisions):

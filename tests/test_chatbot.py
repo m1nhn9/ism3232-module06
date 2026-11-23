@@ -1,11 +1,11 @@
-from module06_agents.change_queue import ChangeQueue
-from module06_agents.chatbot import SupportChatbot
-from module06_agents.fake_model import FakeModel
-from module06_agents.fallback_model import FallbackModel
-from module06_agents.keyword_model import KeywordModel
-from module06_agents.order_tool import OrderLookup
-from module06_agents.stock_tool import StockLookup
-from module06_agents.toolbox import Toolbox
+from change_queue import ChangeQueue
+from chatbot import SupportChatbot
+from fake_model import FakeModel
+from fallback_model import FallbackModel
+from keyword_model import KeywordModel
+from order_tool import OrderLookup
+from stock_tool import StockLookup
+from toolbox import Toolbox
 
 
 class SilentModel:
